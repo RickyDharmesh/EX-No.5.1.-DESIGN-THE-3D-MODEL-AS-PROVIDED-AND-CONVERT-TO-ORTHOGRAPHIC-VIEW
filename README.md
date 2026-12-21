@@ -37,7 +37,7 @@ Switch to drawing mode from design mode
 
 ## OUTPUT
 
-[Exp-5.1 Drawing.pdf](https://github.com/user-attachments/files/36652478/Exp-5.1.Drawing.pdf)
+<img width="1032" height="715" alt="image" src="https://github.com/user-attachments/assets/65dfb74f-ab49-4b53-b264-8876665b509f" />
 
 
 ## RESULT:
