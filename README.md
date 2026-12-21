@@ -37,6 +37,8 @@ Switch to drawing mode from design mode
 
 ## OUTPUT
 
+[Exp-5.1 Drawing.pdf](https://github.com/user-attachments/files/36652478/Exp-5.1.Drawing.pdf)
+
 
 ## RESULT:
 Thus, the given 3D model is converted into orthographic view.
